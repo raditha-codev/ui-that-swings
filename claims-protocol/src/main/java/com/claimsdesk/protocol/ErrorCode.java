@@ -1,0 +1,14 @@
+package com.claimsdesk.protocol;
+
+public enum ErrorCode {
+    NONE,
+    UNAUTHORIZED,
+    FORBIDDEN,
+    NOT_FOUND,
+    VALIDATION_ERROR,
+    OPTIMISTIC_LOCK_CONFLICT,
+    SUPERVISOR_REQUIRED,
+    POLICY_LIMIT_EXCEEDED,
+    INVALID_TRANSITION,
+    INTERNAL_ERROR
+}

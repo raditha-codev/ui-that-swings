@@ -1,0 +1,10 @@
+target/
+*.iml
+.idea/
+.vscode/
+*.log
+*.mv.db
+*.trace.db
+node_modules/
+dist/
+.angular/

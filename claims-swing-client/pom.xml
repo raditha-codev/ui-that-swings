@@ -1,0 +1,33 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.claimsdesk</groupId>
+        <artifactId>claimsdesk-parent</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>claims-swing-client</artifactId>
+    <name>ClaimsDesk Legacy Swing Client</name>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.claimsdesk</groupId>
+            <artifactId>claims-protocol</artifactId>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <configuration>
+                    <mainClass>com.claimsdesk.client.ui.ClaimsDeskApp</mainClass>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>
